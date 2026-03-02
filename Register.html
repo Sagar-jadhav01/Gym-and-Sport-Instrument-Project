@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Register</title>
+    <style type="text/css">
+      /* Full-width input fields */
+      input[type=text], input[type=password] {
+        width: 70%;
+        padding: 12px 20px;
+        margin: 10px 0;
+        display: inline-block;
+        border: 1px solid #ccc;
+        box-sizing: border-box;
+      }
+      /* Set a style for all buttons */
+      button {
+        background-color:  #333;
+        color: white;
+        padding: 14px 16px;
+        margin-left: 15px;
+        border: none;
+        cursor: pointer;
+        width: 80%;
+      }
+      button:hover {
+          background-color: #ddd;
+        color: black;
+        opacity: 1.0;
+      }
+      /* Extra styles for the cancel button */
+      .cancelbtn {
+        width: auto;
+        padding: 10px 18px;
+        background-color:#4CAF50;
+      }
+       span.psw {
+        float: all;
+        padding-top: 16px;
+        padding-left: 30%;
+      }
+      /* Modal Content/Box */
+      .modal-content {
+        background-color: #f2f2f2;
+        margin: 5% auto 5% auto; /* 5% from the top, 15% from the bottom and centered */
+        border: 10px solid #888;
+        width: 35%; /* Could be more or less, depending on screen size */
+        padding: 10px 0px 20px 10px;
+      }
+      /* The Close Button (x) */
+      .close {
+        position: absolute;
+        right: 25px;
+        top: 0;
+        color: #000;
+        font-size: 35px;
+        font-weight: bold;
+        cursor: pointer;
+      }
+      .x{
+        position: relative;
+        padding-right: 20%;
+      }
+      body{
+        background-color: #f2f2f2;
+      }
+      h2,h3{
+        color: green; 
+      }
+      .container{
+        padding-left: 20px;
+      }
+      #in{
+        padding-left: 10px;
+        margin-left: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+  <!--adding Rigistrer form coding-->
+      <div id="id02" class="modal" >
+        <form class="modal-content animate" action="registerpage.php" method="POST" >
+          <div class="x">
+            <span onclick="window.history.back(-1); return false;" class="close" title="Close Modal">&times;
+            </span>
+          </div>
+          <center >
+            <h2>
+              Register
+            </h2>
+            <h3>
+              Please fill in this form to create an account.
+            </h3>
+          </center>
+          <div class="container">
+            <label for="uname">
+              <b>
+                Email Id
+              </b>
+            </label>
+            <br>
+            <input id="in" type="text" placeholder="Enter Email id" name="Email_id" required>
+            <br>
+            <label for="psw">
+              <b>
+                Password
+              </b>
+            </label>
+            <br>
+            <input id="in" type="password" placeholder="Enter Password" name="Password" required>
+            <br>
+            <label for="psw">
+              <b>
+                Comform Password
+              </b>
+            </label>
+            <br>
+            <input id="in" type="password" placeholder="Comfom Password" name="comfom_password" required>
+            <br><br>
+            <label for="Gender"><b>Gender</b></label><br><br>
+            <input  type="radio" name="gender" checked="" value="male" id="in">male
+            <input type="radio" name="gender" value="female">
+            female
+            <input type="radio" name="gender" value="other">
+            other<br><br>
+            <label for="Phone_no"><b>Phone_number</b></label><br>
+            <input id="in" type="text" name="phone_number" placeholder="Enter valid Phone_no" required=""><br><br>
+            <button type="submit" >
+              Register
+            </button><br><br>
+            <label>
+              <input type="checkbox" checked="checked" name="remember">
+              Remember me
+            </label><br><br>
+          </div>
+          <div class="container" style="background-color:#f1f1f1">
+            <button type="submit" onclick="window.history.back(-1); return false;" class="cancelbtn" value="cancel">
+              Cancel
+            </button>
+            <span class="psw">Already have an account?
+              <a href="Loging.html">
+               Login in
+              </a>
+            </span>
+          </div>
+        </form>
+      </div>
+  </body>
+</html>      
